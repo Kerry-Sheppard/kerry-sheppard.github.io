@@ -2,8 +2,9 @@
 title: "About"
 ---
 
-About this site
+This is the first version.
 
 ```{r}
+#| echo: false
 1 + 1
 ```
