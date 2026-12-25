@@ -11,19 +11,25 @@
     "href": "projects/project1.html#committee",
     "title": "Bachelor’s Thesis",
     "section": "Committee",
-    "text": "Committee"
+    "text": "Committee",
+    "crumbs": [
+      "Bachelor's Thesis"
+    ]
   },
   {
     "objectID": "projects/project1.html#links",
     "href": "projects/project1.html#links",
     "title": "Bachelor’s Thesis",
     "section": "Links",
-    "text": "Links"
+    "text": "Links",
+    "crumbs": [
+      "Bachelor's Thesis"
+    ]
   },
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "Kerry’s Site",
+    "title": "Kerry Sheppard",
     "section": "",
     "text": "Graduate student in social psychology\nUniversity of Toronto"
   }

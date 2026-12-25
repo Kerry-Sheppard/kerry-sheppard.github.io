@@ -1,5 +1,5 @@
 ---
-title: "Kerry's Site"
+title: "Kerry Sheppard"
 about:
   template: jolla
   image: images/portrait.jpg
