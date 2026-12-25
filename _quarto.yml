@@ -31,6 +31,12 @@ format:
       - lux
     css: styles.css
     toc: true
+    page-layout: full
+    grid:
+      body-width: 1200px
+      margin-width: 120px
+      gutter-width: 1.5rem
+      
 
 editor: visual
 

@@ -3,6 +3,7 @@ title: "Kerry Sheppard"
 about:
   template: jolla
   image: images/portrait.jpg
+  image-shape: round
   links:
     - text: Intergroup Relations Lab
       href: https://chasteen.psych.utoronto.ca/intergroup-relations-lab
