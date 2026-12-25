@@ -1,0 +1,10 @@
+---
+title: "Error 404 - page not found"
+format: html
+about:
+    template: jolla
+---
+
+![](images/error404face.svg){fig-align="centre" width=25%}
+
+It's possible that the address was entered incorrectly, or I moved or deleted the page you're looking for!
