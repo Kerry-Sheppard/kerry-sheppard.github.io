@@ -11,7 +11,3 @@ about:
 *Graduate student in social psychology*
 
 University of Toronto
-
-```{r}
-1 + 1
-```
