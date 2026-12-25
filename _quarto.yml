@@ -3,7 +3,7 @@ project:
   output-dir: docs
 
 website:
-  title: "Test_website"
+  title: "Kerry's Website v1"
   navbar:
     left:
       - href: index.qmd
