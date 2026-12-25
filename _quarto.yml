@@ -5,11 +5,25 @@ project:
 website:
   title: "Kerry's Website v1"
   navbar:
+    background: primary
+    search: true
     left:
       - href: index.qmd
-        text: Home
+        text: " "
+        icon: house-door-fill
       - about.qmd
       - Recipes.qmd
+      - sidebar:projects
+      
+  sidebar:
+    - id: projects
+      title: "Projects"
+      style: "docked"
+      background: light
+      collapse-level: 2
+      contents:
+      - projects/project1.qmd
+      - projects/project2.qmd
 
 format:
   html:

@@ -12,5 +12,25 @@
     "title": "Kerry’s Site",
     "section": "",
     "text": "Graduate student in social psychology\nUniversity of Toronto\n\n1 + 1\n\n[1] 2"
+  },
+  {
+    "objectID": "projects/project1.html#committee",
+    "href": "projects/project1.html#committee",
+    "title": "Bachelor’s Thesis",
+    "section": "Committee",
+    "text": "Committee",
+    "crumbs": [
+      "Bachelor's Thesis"
+    ]
+  },
+  {
+    "objectID": "projects/project1.html#links",
+    "href": "projects/project1.html#links",
+    "title": "Bachelor’s Thesis",
+    "section": "Links",
+    "text": "Links",
+    "crumbs": [
+      "Bachelor's Thesis"
+    ]
   }
 ]
