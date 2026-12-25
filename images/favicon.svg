@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 100 100" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+    <g transform="matrix(1.157407,0,0,1.157407,-25.810185,-17.708333)">
+        <circle cx="65.5" cy="58.5" r="40.5" style="fill:white;"/>
+    </g>
+    <g transform="matrix(1.157407,0,0,1.157407,-25.810185,-17.708333)">
+        <path d="M65.5,15.9C89.012,15.9 108.1,34.988 108.1,58.5C108.1,82.012 89.012,101.1 65.5,101.1C41.988,101.1 22.9,82.012 22.9,58.5C22.9,34.988 41.988,15.9 65.5,15.9ZM65.5,20.1C44.306,20.1 27.1,37.306 27.1,58.5C27.1,79.694 44.306,96.9 65.5,96.9C86.694,96.9 103.9,79.694 103.9,58.5C103.9,37.306 86.694,20.1 65.5,20.1Z"/>
+    </g>
+    <g transform="matrix(1.431419,0,0,1.44782,-13.297681,-26.221258)">
+        <g transform="matrix(47.465576,0,0,47.465576,71.281636,68)">
+        </g>
+        <text x="16px" y="68px" style="font-family:'OriyaMN', 'Oriya MN';font-size:47.466px;">K<tspan x="43.377px " y="68px ">S</tspan></text>
+    </g>
+</svg>
