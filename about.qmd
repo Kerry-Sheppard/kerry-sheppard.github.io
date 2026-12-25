@@ -2,7 +2,7 @@
 title: "About"
 ---
 
-This is the first version.
+This is the "about" page of the first version.
 
 ```{r}
 #| echo: false

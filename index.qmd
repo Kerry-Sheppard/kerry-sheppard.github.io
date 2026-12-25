@@ -1,10 +1,8 @@
 ---
-title: "Test_website"
+title: "Kerry's Site"
 ---
 
-This is a Quarto website.
-
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+This is the homepage of the first version.
 
 ```{r}
 1 + 1
