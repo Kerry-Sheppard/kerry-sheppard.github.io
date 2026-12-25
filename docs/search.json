@@ -7,13 +7,6 @@
     "text": "This is the “about” page of the first version.\n\n\n[1] 4"
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Kerry’s Site",
-    "section": "",
-    "text": "Graduate student in social psychology\nUniversity of Toronto\n\n1 + 1\n\n[1] 2"
-  },
-  {
     "objectID": "projects/project1.html#committee",
     "href": "projects/project1.html#committee",
     "title": "Bachelor’s Thesis",
@@ -32,5 +25,12 @@
     "crumbs": [
       "Bachelor's Thesis"
     ]
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Kerry’s Site",
+    "section": "",
+    "text": "Graduate student in social psychology\nUniversity of Toronto\n\n1 + 1\n\n[1] 2"
   }
 ]
