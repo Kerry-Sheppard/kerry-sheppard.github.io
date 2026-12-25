@@ -1,14 +1,16 @@
 ---
 title: "Kerry's Site"
-abour:
+about:
   template: jolla
   image: images/portrait.jpg
   links:
-    text: Intergroup Relations Lab
-    href: https://chasteen.psych.utoronto.ca/intergroup-relations-lab
+    - text: Intergroup Relations Lab
+      href: https://chasteen.psych.utoronto.ca/intergroup-relations-lab
 ---
 
-This is the homepage of the first version.
+*Graduate student in social psychology*
+
+University of Toronto
 
 ```{r}
 1 + 1
