@@ -1,18 +1,21 @@
 ---
 title: ""
+format:
+  html: 
+    margin-left: 0%
+    margin-right: 0%
+    toc: false
 ---
 
-::: {style="text-align: center;"}
-![](images/portrait.jpg){width=240px style="border-radius: 100%; margin-bottom: 1rem;"}
-
+:::: {style="text-align: center;"}
 # Kerry Sheppard
 
-*Graduate student in social psychology*  
-*University of Toronto*
-:::
+![](images/portrait.jpg){style="border-radius: 100%; margin-bottom: 1rem;" width="240"}
 
-<br>
+***Graduate student in social psychology*****\
+*University of Toronto***
 
+I am a PhD student researching ageism, elder abuse, and intersectionality. More particularly, I focus on how the combination of ageism and intersecting identities, such as race and gender, (1) contributes to elder abuse, (2) makes getting help more challenging, and (3) compounds negative outcomes for older adults who experience abuse. I am also interested in ageism and intersectionality outside of the abuse context.
 
 <br>
 

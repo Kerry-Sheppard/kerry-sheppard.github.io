@@ -43,7 +43,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-954bee330c5a236fb78f9dcc35faf762.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-c875baf507650d49df16e68bb6105485.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -71,6 +71,7 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<style>html{ scroll-behavior: smooth; }</style>
 
 
 <link rel="stylesheet" href="styles.css">
@@ -127,35 +128,34 @@ ul.task-list li input[type="checkbox"] {
 </div>
       </div> <!-- /container-fluid -->
     </nav>
+  <div id="quarto-announcement" data-announcement-id="43b42fe4b9ed0c72941aed233afd772b" class="alert alert-primary hidden"><div class="quarto-announcement-content">
+<p><strong>NOTICE</strong> - This site is under construction!</p>
+</div><i class="bi bi-x-lg quarto-announcement-action"></i></div>
 </header>
 <!-- content -->
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
-    </div>
+    
 <!-- main -->
 <main class="content column-page" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block"></header>
 
 
 
 
-<div style="text-align: center;">
-<p><img src="images/portrait.jpg" class="img-fluid" style="border-radius: 100%; margin-bottom: 1rem;" width="240"></p>
-<section id="kerry-sheppard" class="level1">
+<section id="kerry-sheppard" class="level1" style="text-align: center;">
 <h1>Kerry Sheppard</h1>
-<p><em>Graduate student in social psychology</em><br>
-<em>University of Toronto</em></p>
-</section>
-</div>
-<p><br></p>
+<p><img src="images/portrait.jpg" class="img-fluid" style="border-radius: 100%; margin-bottom: 1rem;" width="240"></p>
+<p><strong><em>Graduate student in social psychology</em><br>
+<em>University of Toronto</em></strong></p>
+<p>I am a PhD student researching ageism, elder abuse, and intersectionality. More particularly, I focus on how the combination of ageism and intersecting identities, such as race and gender, (1) contributes to elder abuse, (2) makes getting help more challenging, and (3) compounds negative outcomes for older adults who experience abuse. I am also interested in ageism and intersectionality outside of the abuse context.</p>
 <p><br></p>
 <div style="text-align: center;">
 <p><a href="https://chasteen.psych.utoronto.ca/intergroup-relations-lab" class="btn btn-outline-secondary" role="button">Intergroup Relations Lab</a></p>
 </div>
 
 
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
@@ -231,7 +231,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("^(?:http:|https:)\/\/kerry-sheppard\.github\.io");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -245,6 +245,8 @@ ul.task-list li input[type="checkbox"] {
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+            // default icon
+            link.classList.add("external");
         }
       }
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
@@ -563,4 +565,5 @@ ul.task-list li input[type="checkbox"] {
 
 
 
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
 </body></html>

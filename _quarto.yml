@@ -14,7 +14,6 @@ website:
       - about.qmd
       - sidebar:projects
       - Resources.qmd
-      
   sidebar:
       - id: projects
         title: "Projects"
@@ -24,18 +23,26 @@ website:
         contents:
           - projects/project1.qmd
           - projects/project2.qmd
+  announcement:
+    content: "**NOTICE** - This site is under construction!"
+    position: below-navbar
+    dismissable: true
 
 format:
-  html:
-    theme:
-      - simplex
-    css: styles.css
-    toc: true
-    page-layout: full
-    grid:
-      body-width: 1200px
-      margin-width: 120px
-      gutter-width: 1.5rem
+    html:
+      theme:
+        - simplex
+      css: styles.css
+      toc: true
+      page-layout: full
+      grid:
+        body-width: 1200px
+        margin-width: 120px
+        gutter-width: 1.5rem
+      smooth-scroll: true
+      link-external-icon: true
+      link-external-newwindow: false
+      link-external-filter: '^(?:http:|https:)\/\/kerry-sheppard\.github\.io'
       
 
 editor: visual
