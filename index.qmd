@@ -17,5 +17,5 @@ title: ""
 <br>
 
 ::: {style="text-align: center;"}
-[Intergroup Relations Lab](https://utoronto.ca){.btn .btn-outline-secondary role="button"}
+[Intergroup Relations Lab](https://chasteen.psych.utoronto.ca/intergroup-relations-lab){.btn .btn-outline-secondary role="button"}
 :::
