@@ -23,10 +23,6 @@ website:
         contents:
           - projects/project1.qmd
           - projects/project2.qmd
-  announcement:
-    content: "**NOTICE** - This site is under construction!"
-    position: below-navbar
-    dismissable: true
 
 format:
     html:
