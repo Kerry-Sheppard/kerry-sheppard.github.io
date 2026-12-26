@@ -1,14 +1,21 @@
 ---
-title: "Kerry Sheppard"
-about:
-  template: jolla
-  image: images/portrait.jpg
-  image-shape: round
-  links:
-    - text: Intergroup Relations Lab
-      href: https://chasteen.psych.utoronto.ca/intergroup-relations-lab
+title: ""
 ---
 
-*Graduate student in social psychology*
+::: {style="text-align: center;"}
+![](images/portrait.jpg){width=240px style="border-radius: 100%; margin-bottom: 1rem;"}
 
-University of Toronto
+# Kerry Sheppard
+
+*Graduate student in social psychology*  
+*University of Toronto*
+:::
+
+<br>
+
+
+<br>
+
+::: {style="text-align: center;"}
+[Intergroup Relations Lab](https://utoronto.ca){.btn .btn-outline-secondary role="button"}
+:::

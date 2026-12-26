@@ -5,30 +5,30 @@ website:
   favicon: images/favicon.svg
   title: "Kerry's Website v1"
   navbar:
-    background: primary
+    background: light
     search: true
     left:
       - href: index.qmd
         text: " "
         icon: house-door-fill
       - about.qmd
-      - Recipes.qmd
       - sidebar:projects
+      - Resources.qmd
       
   sidebar:
-    - id: projects
-      title: "Projects"
-      style: "docked"
-      background: light
-      collapse-level: 2
-      contents:
-        - projects/project1.qmd
-        - projects/project2.qmd
+      - id: projects
+        title: "Projects"
+        style: "floating"
+        background: secondary
+        collapse-level: 2
+        contents:
+          - projects/project1.qmd
+          - projects/project2.qmd
 
 format:
   html:
     theme:
-      - lux
+      - simplex
     css: styles.css
     toc: true
     page-layout: full
